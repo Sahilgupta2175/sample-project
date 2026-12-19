@@ -7,6 +7,6 @@ export const Route = createFileRoute('/contact')({
 
 function Contact(){
     return (<div>
-      <h1>Hello world from the Contact</h1>
+      <h1>Hello world from the Contact by Sahil Gupta</h1>
     </div>)
 }
