@@ -7,6 +7,6 @@ export const Route = createFileRoute('/about')({
 
 function About(){
     return (<div>
-      <h1>Hello world from the about by Sahil Gupta</h1>
+      <h1>Hello world from the About by Sahil</h1>
     </div>)
 }
